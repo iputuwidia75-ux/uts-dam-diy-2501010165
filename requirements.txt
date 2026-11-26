@@ -1,8 +1,0 @@
-pandas>=2.0
-numpy>=1.24
-requests>=2.31
-beautifulsoup4>=4.12
-lxml>=4.9
-matplotlib>=3.7
-kaggle>=1.6        # opsional: unduh dataset lewat Kaggle API (kredensial di .env)
-# Sistem: poppler-utils (pdftotext) -> di Colab dipasang otomatis oleh notebook
