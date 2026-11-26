@@ -1,0 +1,11 @@
+# Kredensial
+.env
+kaggle.json
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Colab
+sample_data/
+# Arsip sementara
+*.zip

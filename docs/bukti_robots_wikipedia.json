@@ -1,0 +1,9 @@
+{
+  "url_robots": "https://id.wikipedia.org/robots.txt",
+  "md5": "8dd94bf3d01cbb25e0af4e64c0485433",
+  "jumlah_aturan_user_agent_*": 218,
+  "path_target": "/wiki/Daerah_Istimewa_Yogyakarta",
+  "aturan_yang_cocok_dgn_path_target": [],
+  "can_fetch": true,
+  "crawl_delay": null
+}

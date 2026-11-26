@@ -1,0 +1,61 @@
+kab_key,bulan,kunjungan,bulan_ke,suhu_rata2_C,curah_hujan_mm,hari_hujan,jam_hujan,wilayah_wiki,luas_km2,penduduk,kunjungan_per_1000_penduduk,kunjungan_per_km2
+bantul,januari,572588,1,25.55,344.7,27,358.0,Kabupaten Bantul,511.527,980269.0,584.1,1119.4
+yogyakarta,januari,459219,1,25.85,266.6,27,327.0,Kota Yogyakarta,32.819,415605.0,1104.9,13992.5
+sleman,januari,954145,1,25.1,270.1,25,303.0,Kabupaten Sleman,573.749,1125571.0,847.7,1663.0
+kulonprogo,januari,179566,1,25.98,388.5,28,349.0,Kabupaten Kulon Progo,576.803,444994.0,403.5,311.3
+gunungkidul,januari,349958,1,24.84,380.2,29,381.0,Kabupaten Gunungkidul,1475.465,776926.0,450.4,237.2
+bantul,februari,436408,2,25.81,324.7,24,284.0,Kabupaten Bantul,511.527,980269.0,445.2,853.1
+yogyakarta,februari,317573,2,26.4,280.0,23,250.0,Kota Yogyakarta,32.819,415605.0,764.1,9676.5
+sleman,februari,572451,2,25.39,290.7,24,269.0,Kabupaten Sleman,573.749,1125571.0,508.6,997.7
+kulonprogo,februari,131385,2,26.22,323.2,25,291.0,Kabupaten Kulon Progo,576.803,444994.0,295.3,227.8
+gunungkidul,februari,158950,2,24.96,301.4,23,276.0,Kabupaten Gunungkidul,1475.465,776926.0,204.6,107.7
+bantul,maret,215773,3,25.98,282.5,26,288.0,Kabupaten Bantul,511.527,980269.0,220.1,421.8
+yogyakarta,maret,68520,3,26.31,262.8,27,249.0,Kota Yogyakarta,32.819,415605.0,164.9,2087.8
+sleman,maret,120254,3,25.49,309.9,28,275.0,Kabupaten Sleman,573.749,1125571.0,106.8,209.6
+kulonprogo,maret,71740,3,26.33,306.6,28,301.0,Kabupaten Kulon Progo,576.803,444994.0,161.2,124.4
+gunungkidul,maret,39857,3,25.16,348.5,26,299.0,Kabupaten Gunungkidul,1475.465,776926.0,51.3,27.0
+bantul,april,645575,4,25.9,243.1,19,234.0,Kabupaten Bantul,511.527,980269.0,658.6,1262.1
+yogyakarta,april,422468,4,26.27,212.3,22,246.0,Kota Yogyakarta,32.819,415605.0,1016.5,12872.7
+sleman,april,919011,4,25.25,253.1,23,241.0,Kabupaten Sleman,573.749,1125571.0,816.5,1601.8
+kulonprogo,april,242932,4,26.32,211.9,23,252.0,Kabupaten Kulon Progo,576.803,444994.0,545.9,421.2
+gunungkidul,april,395241,4,25.21,171.6,20,221.0,Kabupaten Gunungkidul,1475.465,776926.0,508.7,267.9
+bantul,mei,529660,5,25.54,377.6,29,366.0,Kabupaten Bantul,511.527,980269.0,540.3,1035.4
+yogyakarta,mei,410856,5,25.85,406.9,29,334.0,Kota Yogyakarta,32.819,415605.0,988.6,12518.8
+sleman,mei,924568,5,24.93,432.7,29,356.0,Kabupaten Sleman,573.749,1125571.0,821.4,1611.5
+kulonprogo,mei,168536,5,25.87,581.1,29,385.0,Kabupaten Kulon Progo,576.803,444994.0,378.7,292.2
+gunungkidul,mei,262524,5,24.89,431.3,28,349.0,Kabupaten Gunungkidul,1475.465,776926.0,337.9,177.9
+bantul,juni,553518,6,25.62,101.4,17,170.0,Kabupaten Bantul,511.527,980269.0,564.7,1082.1
+yogyakarta,juni,397040,6,26.0,166.4,18,158.0,Kota Yogyakarta,32.819,415605.0,955.3,12097.9
+sleman,juni,839145,6,24.92,249.1,20,224.0,Kabupaten Sleman,573.749,1125571.0,745.5,1462.6
+kulonprogo,juni,170403,6,25.95,203.6,23,219.0,Kabupaten Kulon Progo,576.803,444994.0,382.9,295.4
+gunungkidul,juni,332808,6,25.0,113.2,18,172.0,Kabupaten Gunungkidul,1475.465,776926.0,428.4,225.6
+bantul,juli,570659,7,24.66,39.5,12,143.0,Kabupaten Bantul,511.527,980269.0,582.1,1115.6
+yogyakarta,juli,407215,7,25.12,66.2,13,144.0,Kota Yogyakarta,32.819,415605.0,979.8,12407.9
+sleman,juli,827049,7,23.96,108.8,18,202.0,Kabupaten Sleman,573.749,1125571.0,734.8,1441.5
+kulonprogo,juli,162449,7,24.95,121.5,18,206.0,Kabupaten Kulon Progo,576.803,444994.0,365.1,281.6
+gunungkidul,juli,338627,7,24.34,42.2,13,100.0,Kabupaten Gunungkidul,1475.465,776926.0,435.9,229.5
+bantul,agustus,409124,8,25.25,95.2,17,169.0,Kabupaten Bantul,511.527,980269.0,417.4,799.8
+yogyakarta,agustus,240902,8,25.59,128.8,19,194.0,Kota Yogyakarta,32.819,415605.0,579.6,7340.3
+sleman,agustus,587798,8,24.37,199.9,21,255.0,Kabupaten Sleman,573.749,1125571.0,522.2,1024.5
+kulonprogo,agustus,128746,8,25.38,183.5,21,268.0,Kabupaten Kulon Progo,576.803,444994.0,289.3,223.2
+gunungkidul,agustus,187549,8,24.83,104.2,16,162.0,Kabupaten Gunungkidul,1475.465,776926.0,241.4,127.1
+bantul,september,465696,9,25.53,140.3,16,237.0,Kabupaten Bantul,511.527,980269.0,475.1,910.4
+yogyakarta,september,235717,9,25.89,159.9,22,257.0,Kota Yogyakarta,32.819,415605.0,567.2,7182.3
+sleman,september,516003,9,24.65,251.6,25,303.0,Kabupaten Sleman,573.749,1125571.0,458.4,899.4
+kulonprogo,september,144309,9,25.65,222.1,26,321.0,Kabupaten Kulon Progo,576.803,444994.0,324.3,250.2
+gunungkidul,september,268194,9,25.24,101.3,20,218.0,Kabupaten Gunungkidul,1475.465,776926.0,345.2,181.8
+bantul,oktober,461496,10,25.55,340.2,28,363.0,Kabupaten Bantul,511.527,980269.0,470.8,902.2
+yogyakarta,oktober,284882,10,25.71,345.9,28,343.0,Kota Yogyakarta,32.819,415605.0,685.5,8680.4
+sleman,oktober,606344,10,24.79,406.1,28,393.0,Kabupaten Sleman,573.749,1125571.0,538.7,1056.8
+kulonprogo,oktober,151007,10,25.78,433.3,30,446.0,Kabupaten Kulon Progo,576.803,444994.0,339.3,261.8
+gunungkidul,oktober,208916,10,25.45,301.7,28,340.0,Kabupaten Gunungkidul,1475.465,776926.0,268.9,141.6
+bantul,november,468321,11,25.45,435.9,28,410.0,Kabupaten Bantul,511.527,980269.0,477.7,915.5
+yogyakarta,november,301642,11,25.57,408.9,26,365.0,Kota Yogyakarta,32.819,415605.0,725.8,9191.1
+sleman,november,670780,11,24.73,462.0,27,382.0,Kabupaten Sleman,573.749,1125571.0,595.9,1169.1
+kulonprogo,november,142338,11,25.69,502.4,27,440.0,Kabupaten Kulon Progo,576.803,444994.0,319.9,246.8
+gunungkidul,november,204374,11,24.76,375.9,26,396.0,Kabupaten Gunungkidul,1475.465,776926.0,263.1,138.5
+bantul,desember,628558,12,25.98,192.9,27,342.0,Kabupaten Bantul,511.527,980269.0,641.2,1228.8
+yogyakarta,desember,548602,12,26.26,193.0,26,311.0,Kota Yogyakarta,32.819,415605.0,1320.0,16716.0
+sleman,desember,1074973,12,25.32,225.0,28,339.0,Kabupaten Sleman,573.749,1125571.0,955.0,1873.6
+kulonprogo,desember,243065,12,26.25,223.2,28,365.0,Kabupaten Kulon Progo,576.803,444994.0,546.2,421.4
+gunungkidul,desember,551394,12,25.22,159.5,22,303.0,Kabupaten Gunungkidul,1475.465,776926.0,709.7,373.7
